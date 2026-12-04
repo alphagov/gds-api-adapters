@@ -8,6 +8,9 @@ updates:
       time: "07:00"
     allow:
       - dependency-type: direct
+    ignore:
+      - dependency-name: "json"
+        versions: [">= 3"]
     cooldown:
       default-days: 3
     open-pull-requests-limit: 25
