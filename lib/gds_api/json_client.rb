@@ -149,13 +149,6 @@ module GdsApi
       )
     end
 
-    def with_ssl_options(method_params)
-      method_params.merge(
-        # This is the default value anyway, but we should probably be explicit
-        verify_ssl: OpenSSL::SSL::VERIFY_NONE,
-      )
-    end
-
     def do_request(method, url, params = nil, additional_headers = {})
       loggable = { request_uri: url, start_time: Time.now.to_f, govuk_request_id: GdsApi::GovukHeaders.headers[:govuk_request_id] }.compact
       start_logging = loggable.merge(action: "start")
@@ -170,9 +163,6 @@ module GdsApi
       method_params = with_timeout(method_params)
       method_params = with_headers(method_params, self.class.default_request_headers, additional_headers)
       method_params = with_auth_options(method_params)
-      if URI.parse(url).is_a? URI::HTTPS
-        method_params = with_ssl_options(method_params)
-      end
 
       ::RestClient::Request.execute(method_params)
     rescue Errno::ECONNREFUSED => e
