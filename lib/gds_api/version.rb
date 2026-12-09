@@ -1,3 +1,3 @@
 module GdsApi
-  VERSION = "104.0.0".freeze
+  VERSION = "104.0.1".freeze
 end

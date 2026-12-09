@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 104.0.1
 
 * Update Collections Pact test to include content type header for Pact v2 compatibility ([PR](https://github.com/alphagov/gds-api-adapters/pull/1444))
 
