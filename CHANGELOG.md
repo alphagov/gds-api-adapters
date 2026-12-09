@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+* Update Collections Pact test to include content type header for Pact v2 compatibility ([PR](https://github.com/alphagov/gds-api-adapters/pull/1444))
+
 ## 104.0.0
 
 * BREAKING: Remove Publishing API's GraphQL methods [PR](https://github.com/alphagov/gds-api-adapters/pull/1434)

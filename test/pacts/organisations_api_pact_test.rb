@@ -121,6 +121,9 @@ describe "GdsApi::Organisations pact tests" do
       .will_respond_with(
         status: 404,
         body: "404 error",
+        headers: {
+          "Content-Type" => "text/plain; charset=utf-8",
+        },
       )
 
     assert_raises(GdsApi::HTTPNotFound) do
