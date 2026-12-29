@@ -29,7 +29,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency "minitest", "~> 6.0"
   s.add_development_dependency "minitest-around", "~> 0.5"
   s.add_development_dependency "minitest-mock"
-  s.add_development_dependency "mocha", "~> 3.0"
+  s.add_development_dependency "mocha", "~> 4.0"
   s.add_development_dependency "pact", "~> 1.62"
   s.add_development_dependency "pact_broker-client", "~> 1.65"
   s.add_development_dependency "pact-consumer-minitest", "~> 1.0"
@@ -40,5 +40,5 @@ Gem::Specification.new do |s|
   s.add_development_dependency "rubocop-govuk", "6.0.0"
   s.add_development_dependency "simplecov", "~> 1.0"
   s.add_development_dependency "timecop", "~> 0.9"
-  s.add_development_dependency "webmock", "~> 5.1"
+  s.add_development_dependency "webmock", "~> 6.0"
 end
